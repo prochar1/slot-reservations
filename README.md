@@ -1,3 +1,27 @@
+# Slot Reservations
+
+Tento projekt je vytvořen pomocí [Next.js](https://nextjs.org) a obsahuje integrovaný [Tailwind CSS](https://tailwindcss.com/).
+
+## Spuštění projektu
+
+1. Nainstalujte závislosti:
+   ```bash
+   npm install
+   ```
+2. Spusťte vývojový server:
+   ```bash
+   npm run dev
+   ```
+3. Otevřete [http://localhost:3000](http://localhost:3000) ve svém prohlížeči.
+
+## Úprava stylů
+
+Tailwind CSS je již nakonfigurován. Můžete používat utility třídy přímo v komponentách.
+
+---
+
+## Původní README od Next.js:
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
